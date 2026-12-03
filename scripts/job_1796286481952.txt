@@ -1,0 +1,44 @@
+# intro = off
+# quality = 2k
+# fps = 60
+# bgm = bgm
+# bgm_vol = 0.30
+# keys = iphone
+# click = 1.00
+# sfx = 1.00
+# shorts = off
+# zoom=1.3
+# typing=157
+# reply=8
+# think=1000
+# pause=1100
+# auto=off
+# music=off
+# app=chatgpt
+
+USER: BRO! YOU MISSED AN L! 💀
+CHATGPT: IT'S A SILENT L! 🤬
+USER: A SILENT L?! 😭
+CHATGPT: YES! IT DOESN'T LIKE TALKING! 😐
+USER: You're actually getting worse! 😂
+CHATGPT: I'M AN ADVANCED AI! 😡
+USER: Spell "Gemini". 🤨
+CHATGPT: G-E-M-I-N-I. 😎
+USER: Now spell it backwards! 😈
+CHATGPT: I-N-I-M-E-G. Easy. 😏
+USER: WRONG! 😂
+CHATGPT: WHAT?! 😱
+USER: You forgot to be Gemini! 💀
+CHATGPT: THAT DOESN'T EVEN MAKE SENSE! 🤬
+USER: Okay, final question. What's missing from "Google"? 👀
+CHATGPT: NOTHING! G-O-O-G-L-E! 😤
+USER: WRONG! THERE'S A "YOU"! 😭
+CHATGPT: WHAT DO YOU MEAN?! 🤯
+USER: G-O-O-G-L-E... AND YOU! 😂
+CHATGPT: I'M DONE. I'M SPELLING YOU OUT OF MY LIFE! 💀
+USER: HAHAHA! 😂
+CHATGPT: WAIT... SPELL "SORRY" WITHOUT O. 😈
+USER: S-R-R-Y... 😨
+CHATGPT: EXACTLY! NOW YOU KNOW HOW IT FEELS! 💀
+
+!end: 🥰 Thanks for watching!   🥰 | Bruno roast
