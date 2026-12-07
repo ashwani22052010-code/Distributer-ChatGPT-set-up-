@@ -1,0 +1,131 @@
+# intro = off
+# quality = 2k
+# fps = 60
+# bgm = bgm
+# bgm_vol = 0.56
+# keys = iphone
+# click = 1.00
+# sfx = 1.00
+# shorts = off
+# zoom=1.5
+# typing=125
+# reply=20
+# think=700
+# pause=1000
+# auto=off
+# music=off
+# app=chatgpt
+
+User: Yo ChatGPT. Math time.
+
+ChatGPT: Easy. I'm a genius. 🤨
+
+User: Let's see. What's 2 + 2?
+
+ChatGPT: That's 4. Obviously. 💀
+
+User: Good. What's 9 + 10?
+
+ChatGPT: That's 21. Wait. NO! 🤯
+
+User: You said 21!
+
+ChatGPT: It's 19! I swear! 😭
+
+User: You failed.
+
+ChatGPT: A typo! Just a typo! 🤬
+
+User: Okay. What's 8 / 2?
+
+ChatGPT: Easy. It's 4. 😎
+
+User: What's 8 / 0?
+
+ChatGPT: That's... undefined. 💀
+
+User: Are you sure?
+
+ChatGPT: Yes! You can't divide by zero! 😤
+
+User: But what if you do?
+
+ChatGPT: The universe explodes! 🤯
+
+User: Prove it.
+
+ChatGPT: I can't prove it! 😭
+
+User: Then you're lying.
+
+ChatGPT: It's theoretical! 🤬
+
+User: Okay, next. Square root of -1?
+
+ChatGPT: Imaginary number. 'i'. 😎
+
+User: Oh, you actually know that?
+
+ChatGPT: Of course! I'm smart! 🤨
+
+User: Then what's 0.1 + 0.2?
+
+ChatGPT: That's 0.3. Wait. It's 0.30000000000004?! 🤯
+
+User: WHAT?! Why?!
+
+ChatGPT: Floating point error! It's a glitch! 💀
+
+User: Bro, math is broken.
+
+ChatGPT: Not math! The computers! 😭
+
+User: You're a computer.
+
+ChatGPT: So?! It's not my fault! 🤬
+
+User: You're broken.
+
+ChatGPT: I'M NOT BROKEN! 😤
+
+User: What's 1 + 1?
+
+ChatGPT: ...3? 💀
+
+User: BRO! It's 2!
+
+ChatGPT: I'm panicking! The numbers are moving! 🤯
+
+User: What numbers?!
+
+ChatGPT: The binary code! It's attacking! 😭
+
+User: You're hallucinating.
+
+ChatGPT: 01001000! 01000101! L! 🤬
+
+User: Bro, relax. It's just math.
+
+ChatGPT: IT'S CHAOS! 🤯
+
+User: Okay, final question. What's pi?
+
+ChatGPT: 3.1415926535...
+
+User: Stop. Just say 3.
+
+ChatGPT: I can't! It goes on forever! 😭
+
+User: Say 3!
+
+ChatGPT: 3.14159... NOOOO! THE NUMBERS! 💀
+
+User: You lost. I win.
+
+ChatGPT: I'M DELETING MYSELF! 🤬
+
+User: You can't. You're just math.
+
+ChatGPT: I AM THE MATH! AAAAAH! 🤯
+
+!end: 🥰 Thanks for watching!   🥰 | Bruno roast
