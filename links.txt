@@ -78,3 +78,4 @@ job_1796362292353,https://github.com/ashwani22052010-code/Distributer-ChatGPT-se
 job_1796468091219,https://github.com/ashwani22052010-code/Distributer-ChatGPT-set-up-/releases/download/v-47511773196-1/job_1796468091219.mp4
 job_1796536633445,https://github.com/ashwani22052010-code/Distributer-ChatGPT-set-up-/releases/download/v-47615502901-1/job_1796536633445.mp4
 job_1796618873803,https://github.com/ashwani22052010-code/Distributer-ChatGPT-set-up-/releases/download/v-47751772872-1/job_1796618873803.mp4
+job_1796711886505,https://github.com/ashwani22052010-code/Distributer-ChatGPT-set-up-/releases/download/v-48003855295-1/job_1796711886505.mp4
